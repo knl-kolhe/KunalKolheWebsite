@@ -12,9 +12,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="logo/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="logo/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="logo/favicon-16x16.png">
-    <!-- <link rel="manifest" href="logo/site.webmanifest"> -->
     <link rel="mask-icon" href="logo/safari-pinned-tab.svg" color="#5bbad5">
     <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="logo/browserconfig.xml">
     <meta name="theme-color" content="#ffffff">
     <link rel="manifest" href="./manifest.webmanifest" />
     <!-- Import Javascript libraries from CDNs -->
@@ -43,16 +43,13 @@
                           Projects
                         </a>
                         <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                            <a class="dropdown-item" href="http://knlkolhe.pythonanywhere.com/">Data Visualiztion Project</a>
-                            <a class="dropdown-item" href="./VisProject1/VisProject1.html">Data Visualiztion mini-project</a>
-                            <div class="dropdown-divider"></div>
                             <a class="dropdown-item" href="http://ijaecs.iraj.in/paper_detail.php?paper_id=16297">Simplifying Online Transaction Resarch Paper</a>
                             <a class="dropdown-item" href="https://www.ijresm.com/Vol.2_2019/Vol2_Iss4_April19/IJRESM_V2_I4_132.pdf">OCR to reach credit/debit card from camera</a>
                         </div>
                     </li>
                     <li class="nav-item"><a href="#timeline-content" class="nav-link text-uppercase">Timeline</a></li>
                     <li class="nav-item"><a href="https://www.github.com/knl-kolhe" target="_blank" class="nav-link text-uppercase">GitHub</a></li>
-                    <li class="nav-item"><a href="https://knls.home.blog/" target="_blank" class="nav-link text-uppercase">Blog</a></li>
+                    <li class="nav-item"><a href="./blog/" class="nav-link text-uppercase">Blog</a></li>
                     <li class="nav-item"><a href="https://www.linkedin.com/in/kunal-kolhe-2560b3176/" target="_blank" class="nav-link text-uppercase">LinkedIn</a></li>
                     <li class="nav-item"><a href="mailto:knl.kolhe@gmail.com" target="_blank" class="nav-link text-uppercase">Email</a></li>
 
@@ -93,7 +90,7 @@
                     <h6>Github</h6>
                 </div>
                 <div id="blog-sr" class="col-md-2">
-                    <a href="https://knls.home.blog/" target="_blank" class="btn"><i class="fa fa-wordpress fa-5x" style="color: #ffffff;"></i></a>
+                    <a href="./blog/" class="btn"><i class="fa fa-pencil fa-5x" style="color: #ffffff;"></i></a>
                     <h6>Blog</h6>
                 </div>
                 <div id="linkedin-sr" class="col-md-2">
@@ -210,126 +207,94 @@
     </div>
     <div class="parallax-spiral-2">
         <div id="timeline-content" name="timeline-content">
-            <!-- <h1>Projects</h1> -->
-            <!-- <h1 class='text-light'>Timeline</h1> -->
-            <ul class="timeline">
-                <li class="event" data-date="1998">
-                    <h3>Started to learn my first Language</h3>
-                    <p>This was not a computer programming language, but it allowed me to convey my thoughts to other Humans. </p>
-                </li>
-                <li class="event" data-date="2007">
-                    <h3>Learned my first programming Language</h3>
-                    <p>This was the first time I could program a computer to follow my instructions. (not counting GUIs)
-                        <p/>
-                        <p>The language was Logo.</p>
-                </li>
-                <li class="event" id="date" data-date="2010">
-                    <h3>I made my first website!</h3>
-                    <p>The website was ugly and the coolest thing about it was the Marquee.
-                        <p/>
-                        <p>I was only using HTML and I had forgotten how ugly old websites looked. To be fair, I have come a long way since then as evidenced by this.</p>
-                </li>
-                <div id="timeline-hidden" style="display:none">
-                    <li class="event" id="date" data-date="2013">
-                        <h3>I started learning C++</h3>
-                        <p>C++ was the first mainstream language I coded with.
-                            <p/>
-                            <p>It has not let me down, since it got me my first job as a Senior Research Assistant with Telluric Labs LLC.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2013">
-                        <h3>I learned Assembly Language</h3>
-                        <p>I had to program Intel 8085 based microprocessors.
-                            <p/>
-                            <p>It was fun, but I'm glad that part of computer history is over and I thank everyone who went through it and developed the world as we know it.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2015">
-                        <h3>I started using Python</h3>
-                        <p>Most of the projects I have done are in Python, since it is easy to use and extremely powerful.</p>
-                        <p/>
-                        <p>I can't say I learned Python, because can you truly learn something which is always changing?</p>
-                    </li>
-                    <li class="event" id="date" data-date="2016">
-                        <h3>I attended an IoT workshop</h3>
-                        <p>I learned about Internet of Things and how to program Arduino's and use various sensors.</p>
-                        <p/>
-                        <p>There was a competetion held after this workshop, where I won 1st place 🎉.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2017">
-                        <h3>I started using Java and SQL</h3>
-                        <p>I used Java, SQL, and JDBC to make a movie ticket booking application for the desktop.</p>
-                        <p>My group had the second best 🎉 mini-project out of a class of 120.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2017">
-                        <h3>I started using Android</h3>
-                        <p>I had an assignment for which we had to make an Android app with SQLite connectivity.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2017,2018">
-                        <h3>Android Application Development sessions</h3>
-                        <p>There were about 120 participants for each year.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2017">
-                        <h3>Programming with C++ session</h3>
-                        <p>There were about 120 participants for this session as well.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2018">
-                        <h3>CUDA C</h3>
-                        <p>I had an assignment for my High Performance Computing course, in which I had to parallelize some task using CUDA C to run it on a NVIDIA GPU.</p>
-                        <p/>
-                        <p>I wrote a convolution operation in serial and parallel. I saw 23x improvent in speeds.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2018">
-                        <h3>Machine Learning</h3>
-                        <p>I took a Stanford course on Introduction to Machine Learning on Coursera, which got me interested in leveraging patterns which we can now see in the age of Big Data.</p>
-                        <p/>
-                        <p>I completed this course in 2 weeks, before moving on to the next course by Dr. Andrew Ng.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2018">
-                        <h3>Deep Learning</h3>
-                        <p>I took a Deeplearn.ai course for Deep Learning Specialization on Coursera</p>
-                    </li>
-                    <li class="event" id="date" data-date="2019">
-                        <h3>Edge Computing</h3>
-                        <p>I worked on a project"Automatic F1 Car Detection". I deployed a ML model I trained on a raspberry Pi and the data gathered was visible on a website accessible to anyone on the network.
-                        </p>
-                        <p/>
-                        <p>My mentor for this project was Mr. Sunil Desai who is the co-founder of Maven systems (now a MosChip Company). I presented this project at a project competetion at Pune Institute of Computer Technology.</p>
-                    </li>
-                    <li class="event" id="date" data-date="2019">
-                        <h3>Final Year Project</h3>
-                        <p>My final year project was a prototype system to validate online transactions using face recognition.
-                        </p>
-                        <p/>
-                        <p>I designed, trained and deployed the Machine Learning model for this project.</p>
-                    </li>
-                    <li class="event" id="date" data-date="April 4th 2019">
-                        <h3>OCR to Read Credit/Debit Card Details to Autofill Forms on Payment Portals</h3>
-                        <p>We published a <a href="https://www.ijresm.com/Vol.2_2019/Vol2_Iss4_April19/IJRESM_V2_I4_132.pdf">paper</a> on our work during the final year project.
-                        </p>
-                    </li>
-                    <li class="event" id="date" data-date="June 19th 2019">
-                        <h3>Simplifying Online Transactions</h3>
-                        <p><a href="http://ijaecs.iraj.in/paper_detail.php?paper_id=16297">Paper</a> presentation at ICRICSIT-2019 in Pune, where I presented and won 3rd best presentation.
-                        </p>
-                    </li>
-                    <li class="event" id="date" data-date="November 11th 2019">
-                        <h3>Simplifying Online Transactions</h3>
-                        <p><a href="http://ijaecs.iraj.in/paper_detail.php?paper_id=16297">Paper</a> on the work done for our project.
-                        </p>
-                    </li>
-                    <li class="event" id="date" data-date="2020">
-                        <h3>Visualization Project 1</h3>
-                        <p>Data <a href="./VisProject1/VisProject1.html">visualization</a> using d3.js
-                        </p>
-                    </li>
-                    <li class="event" id="date" data-date="2020">
-                        <h3>Visualization Final Project</h3>
-                        <p>Data <a href="http://knlkolhe.pythonanywhere.com/">visualization</a> dashboard using d3.js
-                        </p>
-                    </li>
-                </div>
-            </ul>
-            <button id="timeline-toggle" type="button" class="block" onclick="myFunction()">Click to expand timeline</button>
-        </div>
+  <h1 class="text-light">Timeline</h1>
+  <ul class="timeline">
+    <li class="event" data-date="1998">
+      <h3>Started to learn my first Language</h3>
+      <p>This was not a computer programming language, but it allowed me to convey my thoughts to other Humans.</p>
+    </li>
+    <li class="event" data-date="2007">
+      <h3>Learned my first programming Language</h3>
+      <p>This was the first time I could program a computer to follow my instructions. (not counting GUIs)</p>
+      <p>The language was Logo.</p>
+    </li>
+    <li class="event" data-date="2010">
+      <h3>I made my first website!</h3>
+      <p>The website was ugly and the coolest thing about it was the Marquee.</p>
+      <p>I was only using HTML and I had forgotten how ugly old websites looked. To be fair, I have come a long way since then as evidenced by this.</p>
+    </li>
+
+    <!-- Hidden/Expandable Timeline Events -->
+    <div id="extra-timeline" style="display: none;">
+      <li class="event" data-date="2013">
+        <h3>I started learning C++</h3>
+        <p>C++ was the first mainstream language I coded with. It got me my first job as a Senior Research Assistant with Telluric Labs LLC.</p>
+      </li>
+      <li class="event" data-date="2013">
+        <h3>I learned Assembly Language</h3>
+        <p>I had to program Intel 8085-based microprocessors. It was fun, but I'm glad that part of computer history is over.</p>
+      </li>
+      <li class="event" data-date="2015">
+        <h3>I started using Python</h3>
+        <p>Most of the projects I have done are in Python. It's easy to use and extremely powerful.</p>
+      </li>
+      <li class="event" data-date="2016">
+        <h3>I attended an IoT workshop</h3>
+        <p>Learned about Arduino and various sensors. I won 1st place in the competition 🎉.</p>
+      </li>
+      <li class="event" data-date="2017">
+        <h3>I started using Java and SQL</h3>
+        <p>Created a movie ticket booking app using Java, SQL, and JDBC. Our mini-project ranked second 🎉.</p>
+      </li>
+      <li class="event" data-date="2017">
+        <h3>I started using Android</h3>
+        <p>Developed an Android app with SQLite for an assignment.</p>
+      </li>
+      <li class="event" data-date="2017,2018">
+        <h3>Android App Dev Sessions</h3>
+        <p>Hosted sessions with about 120 participants each year.</p>
+      </li>
+      <li class="event" data-date="2017">
+        <h3>Programming with C++ session</h3>
+        <p>Organized for a batch of 120 participants.</p>
+      </li>
+      <li class="event" data-date="2018">
+        <h3>CUDA C</h3>
+        <p>Wrote a convolution operation using CUDA C, achieving a 23x performance boost.</p>
+      </li>
+      <li class="event" data-date="2018">
+        <h3>Machine Learning</h3>
+        <p>Completed Stanford's ML course by Andrew Ng in 2 weeks on Coursera.</p>
+      </li>
+      <li class="event" data-date="2018">
+        <h3>Deep Learning</h3>
+        <p>Completed the Deep Learning Specialization from deeplearning.ai on Coursera.</p>
+      </li>
+      <li class="event" data-date="2019">
+        <h3>Edge Computing</h3>
+        <p>Deployed ML on Raspberry Pi for F1 car detection. Presented at Pune Institute of Computer Technology.</p>
+      </li>
+      <li class="event" data-date="2019">
+        <h3>Final Year Project</h3>
+        <p>Built a face recognition system for validating online transactions.</p>
+      </li>
+      <li class="event" data-date="April 4th 2019">
+        <h3>OCR to Read Card Details</h3>
+        <p>Published a <a href="https://www.ijresm.com/Vol.2_2019/Vol2_Iss4_April19/IJRESM_V2_I4_132.pdf">paper</a> on autofilling payment forms using OCR.</p>
+      </li>
+      <li class="event" data-date="June 19th 2019">
+        <h3>Conference Presentation</h3>
+        <p><a href="http://ijaecs.iraj.in/paper_detail.php?paper_id=16297">Presented</a> and won 3rd best at ICRICSIT-2019.</p>
+      </li>
+      <li class="event" data-date="November 11th 2019">
+        <h3>Paper Publication</h3>
+        <p>Published final paper on project work — <a href="http://ijaecs.iraj.in/paper_detail.php?paper_id=16297">read here</a>.</p>
+      </li>
+    </div>
+  </ul>
+  <button id="timeline-toggle" type="button" class="block" aria-expanded="false" aria-controls="extra-timeline">Click to expand timeline</button>
+</div>
+
     </div>
 
     <div class="float">
@@ -438,6 +403,7 @@
             viewFactor: 0.05
         });
     </script>
+    <script src="js/timeline-toggle.js"></script>
 
 </body>
 </html>
