@@ -1,5 +1,10 @@
 /* Blog styles layered on top of the site stylesheet. */
 
+body {
+    background-color: #000000;
+    color: #f1f1f1;
+}
+
 .blog-navbar {
     background: #000;
     box-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
