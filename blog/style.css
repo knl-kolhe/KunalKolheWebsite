@@ -15,6 +15,19 @@
     padding-bottom: 60px;
 }
 
+html.blog-public {
+    background-color: #000;
+    background-image: url('../images/spiral.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+body.blog-public {
+    background-color: transparent;
+}
+
 .admin-main {
     max-width: 1120px;
 }
@@ -23,22 +36,10 @@
     max-width: 520px;
 }
 
-.blog-hero {
-    margin: 10px 0 40px;
-}
-
-.blog-hero h1 {
-    font-weight: 300;
-    letter-spacing: 1px;
-}
-
-.blog-tagline {
-    color: rgba(255, 255, 255, 0.65);
-}
-
 .blog-card {
-    background: rgba(59, 59, 59, 0.55);
-    border-left: 4px solid #4bc98e;
+    background: #000000;
+    border: 1px solid rgba(0, 255, 115, 0.28);
+    border-left: 4px solid #00ff73;
     border-radius: 4px;
     padding: 24px;
     margin-bottom: 24px;
@@ -133,7 +134,7 @@
 }
 
 .blog-content blockquote {
-    border-left: 3px solid #4bc98e;
+    border-left: 3px solid #00ff73;
     padding-left: 16px;
     color: rgba(255, 255, 255, 0.75);
 }
@@ -219,8 +220,9 @@
 }
 
 .auth-card {
-    background: rgba(59, 59, 59, 0.55);
-    border-left: 4px solid #4bc98e;
+    background: #000000;
+    border: 1px solid rgba(0, 255, 115, 0.28);
+    border-left: 4px solid #00ff73;
     border-radius: 4px;
     padding: 28px;
 }

@@ -6,16 +6,7 @@ $contactReturn = blog_url('') . '#contact';
 
 blog_header('Blog');
 ?>
-<header class="blog-hero text-center">
-    <h1 class="text-theme"><?= e(BLOG_TITLE) ?></h1>
-    <p class="blog-tagline"><?= e(BLOG_TAGLINE) ?></p>
-    <div class="blog-share justify-content-center mt-3">
-        <button type="button" class="btn btn-outline-light btn-sm" data-share-url="<?= e(absolute_url(blog_url(''))) ?>" data-share-title="<?= e(BLOG_TITLE) ?>">
-            <i class="fa fa-link"></i> Share this blog
-        </button>
-        <span class="blog-meta" data-share-status role="status" aria-live="polite"></span>
-    </div>
-</header>
+<h1 class="sr-only">Blog</h1>
 
 <?php if ($posts === []): ?>
     <div class="blog-card text-center">
@@ -42,6 +33,13 @@ blog_header('Blog');
         </article>
     <?php endforeach; ?>
 <?php endif; ?>
+
+<div class="blog-share justify-content-end mb-3">
+    <button type="button" class="btn btn-outline-light btn-sm" data-share-url="<?= e(absolute_url(blog_url(''))) ?>" data-share-title="<?= e(BLOG_TITLE) ?>">
+        <i class="fa fa-link"></i> Share this blog
+    </button>
+    <span class="blog-meta" data-share-status role="status" aria-live="polite"></span>
+</div>
 
 <?php require __DIR__ . '/includes/contact-form.php'; ?>
 <?php blog_footer(); ?>

@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-function layout_head(string $title, bool $noindex = false): void
+function layout_head(string $title, bool $noindex = false, string $pageClass = ''): void
 {
     ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en"<?= $pageClass !== '' ? ' class="' . e($pageClass) . '"' : '' ?>>
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,22 +21,25 @@ function layout_head(string $title, bool $noindex = false): void
     <meta name="msapplication-TileColor" content="#da532c">
     <meta name="msapplication-config" content="<?= e(site_url('logo/browserconfig.xml')) ?>">
     <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="<?= e(site_url('css/stylesheet.css')) ?>">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="<?= e(site_url('css/stylesheet.css')) ?>">
     <link rel="stylesheet" href="<?= e(blog_url('style.css')) ?>">
 </head>
-<body>
+<body<?= $pageClass !== '' ? ' class="' . e($pageClass) . '"' : '' ?>>
     <?php
 }
 
-function layout_scripts(): void
+function layout_scripts(bool $includeNavbar = false): void
 {
     ?>
     <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
     <script src="<?= e(blog_url('blog.js')) ?>"></script>
+    <?php if ($includeNavbar): ?>
+    <script src="<?= e(site_url('js/navbar.js')) ?>"></script>
+    <?php endif; ?>
 </body>
 </html>
     <?php
@@ -44,22 +47,29 @@ function layout_scripts(): void
 
 function blog_header(string $title): void
 {
-    layout_head($title);
+    layout_head($title, false, 'blog-public');
     ?>
-<nav class="navbar navbar-expand-md navbar-dark fixed-top py-3 blog-navbar">
+<nav class="navbar navbar-expand-md navbar-dark fixed-top py-3">
     <div class="container">
         <a class="navbar-brand text-uppercase font-weight-bold" href="<?= e(site_url('index.html')) ?>"><?= e(SITE_NAME) ?></a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#blogNav" aria-controls="blogNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="blogNav">
+        <button type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler navbar-toggler-right"><i class="fa fa-bars" style="color: #ffffff;"></i></button>
+        <div id="navbarSupportedContent" class="collapse navbar-collapse">
             <ul class="navbar-nav ml-auto">
                 <li class="nav-item"><a class="nav-link text-uppercase" href="<?= e(site_url('index.html')) ?>">Home</a></li>
                 <li class="nav-item"><a class="nav-link text-uppercase" href="<?= e(site_url('resume.html')) ?>">Resume</a></li>
-                <li class="nav-item active"><a class="nav-link text-uppercase" href="<?= e(blog_url('')) ?>">Blog</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-uppercase" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Projects
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="http://ijaecs.iraj.in/paper_detail.php?paper_id=16297">Simplifying Online Transaction Resarch Paper</a>
+                        <a class="dropdown-item" href="https://www.ijresm.com/Vol.2_2019/Vol2_Iss4_April19/IJRESM_V2_I4_132.pdf">OCR to reach credit/debit card from camera</a>
+                    </div>
+                </li>
                 <li class="nav-item"><a class="nav-link text-uppercase" href="https://www.github.com/knl-kolhe" target="_blank" rel="noopener">GitHub</a></li>
+                <li class="nav-item active font-weight-bold"><a class="nav-link text-uppercase" href="<?= e(blog_url('')) ?>">Blog</a></li>
                 <li class="nav-item"><a class="nav-link text-uppercase" href="https://www.linkedin.com/in/kunal-kolhe-2560b3176/" target="_blank" rel="noopener">LinkedIn</a></li>
-                <li class="nav-item"><a class="nav-link text-uppercase" href="#contact">Contact</a></li>
+                <li class="nav-item"><a class="nav-link text-uppercase" href="mailto:knl.kolhe@gmail.com" target="_blank">Email</a></li>
             </ul>
         </div>
     </div>
@@ -80,7 +90,7 @@ function blog_footer(): void
     </div>
 </footer>
     <?php
-    layout_scripts();
+    layout_scripts(true);
 }
 
 function auth_header(string $title): void
